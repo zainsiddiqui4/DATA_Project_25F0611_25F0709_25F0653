@@ -1,0 +1,15 @@
+Tick|EventType|Target
+3|Spawn|BB-512
+5|Hijack|BB-876
+7|Spawn|BB-305
+9|Cyber|Syntax Sector (West)
+11|Spawn|BB-118
+12|Fuel|BB-437
+15|Spawn|BB-622
+16|Medical|BB-305
+18|Missing|PK404
+19|Spawn|BB-733
+21|Weather|BB-512
+23|Mechanical|BB-118
+25|War|NA-640
+25|War|NA-429

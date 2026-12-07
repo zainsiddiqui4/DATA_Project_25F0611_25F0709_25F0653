@@ -1,0 +1,12 @@
+Callsign|Type|Airline|From|To|Passengers|Fuel|CurrentSector|AssignedRunway|Priority|ArrivalTick
+BB-876|Airbus A320neo|BlackBox|NullVoid|Hakuna|165|15|Air Segment (North)|Runway 04|9|0
+BB-437|Viking DHC-8|BlackBox|BitLand|NeverLand|60|12|Cache Fly (East)|Runway 09|9|0
+BB-211|ATR 72|BlackBox|Haboot|Suood|70|10|Syntax Sector (West)|Runway 17|9|0
+BB-940|MedEvac-1|BlackBox|TownsWill|NullVoid|4|8|Control Tower|Runway 12|9|0
+BB-512|ATR 72|BlackBox|Suood|BitLand|72|12|Holding Pattern Delta|Runway 17|9|3
+BB-305|Airbus A320neo|BlackBox|Hakuna|BitLand|180|14|Air Segment (North)|Runway 04|9|7
+BB-118|Viking DHC-8|BlackBox|NeverLand|BitLand|55|11|Cache Fly (East)|Runway 09|9|11
+BB-622|Hercules C-130|BlackBox|BitLand|Haboot|92|13|Control Tower|Runway 12|9|15
+BB-733|ATR 72|BlackBox|TownsWill|BitLand|66|12|Syntax Sector (West)|Runway 17|9|19
+NA-640|C-130|NullAir|Hostile|Restricted Zone|1|99|Alpha Tree (South)|Restricted Zone|1|25
+NA-429|MIG-21|NullAir|Hostile|Restricted Zone|1|99|Alpha Tree (South)|Restricted Zone|1|25
